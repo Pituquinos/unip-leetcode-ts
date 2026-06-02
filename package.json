@@ -1,0 +1,31 @@
+{
+  "name": "unip-leetcode-ts",
+  "version": "1.0.0",
+  "description": "Soluciones de LeetCode con TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "tsc --noEmit",
+    "run:06": "tsx solutions/06-add-two-numbers.ts",
+    "run:07": "tsx solutions/07-longest-substring-without-repeating-characters.ts",
+    "run:08": "tsx solutions/08-3sum.ts",
+    "run:09": "tsx solutions/09-container-with-most-water.ts",
+    "run:10": "tsx solutions/10-group-anagrams.ts",
+    "run:mine": "npm run run:06 && npm run run:07 && npm run run:08 && npm run run:09 && npm run run:10"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pituquinos/unip-leetcode-ts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Pituquinos/unip-leetcode-ts/issues"
+  },
+  "homepage": "https://github.com/Pituquinos/unip-leetcode-ts#readme",
+  "devDependencies": {
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
